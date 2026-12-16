@@ -116,14 +116,15 @@ A curated list of awesome CAD (Computer-Aided Design) software, tools, libraries
 
 ## Open Source CAD
 
-- [FreeCAD](https://www.freecad.org) - Parametric 3D CAD modeler (LGPL).
-- [LibreCAD](https://librecad.org) - 2D CAD drawing platform (GPL).
-- [QCAD](https://www.qcad.org) - 2D CAD for technical drawing (GPL).
-- [OpenSCAD](https://openscad.org) - Programmatic 3D CAD (modeling through code).
-- [SolveSpace](https://solvespace.com) - Parametric 2D/3D CAD (GPL).
 - [BRL-CAD](https://brlcad.org) - Cross-platform solid modeling system (BSD).
-- [HeeksCAD](https://github.com/Heeks/heekscad) - Open-source CAD/CAM application.
+- [CADground](https://github.com/flatlogic/cadground) - Local 3D workspace for inspecting real-world scans, taking measurements and reconstructing editable CAD with AI agents (GPL-3.0-only).
 - [CadQuery](https://cadquery.readthedocs.io) - Python parametric 3D CAD modeling library.
+- [FreeCAD](https://www.freecad.org) - Parametric 3D CAD modeler (LGPL).
+- [HeeksCAD](https://github.com/Heeks/heekscad) - Open-source CAD/CAM application.
+- [LibreCAD](https://librecad.org) - 2D CAD drawing platform (GPL).
+- [OpenSCAD](https://openscad.org) - Programmatic 3D CAD (modeling through code).
+- [QCAD](https://www.qcad.org) - 2D CAD for technical drawing (GPL).
+- [SolveSpace](https://solvespace.com) - Parametric 2D/3D CAD (GPL).
 
 ---
 
